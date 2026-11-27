@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" width="400" height="480" role="img" aria-label="Profile portrait 001">
+  <defs>
+    <linearGradient id="g001" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBE9EC"/>
+      <stop offset="100%" stop-color="#FAF8F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="480" fill="url(#g001)"/>
+  <circle cx="137" cy="143" r="110" fill="#E8A0B0" opacity="0.22"/>
+  <circle cx="263" cy="277" r="85" fill="#D95B72" opacity="0.14"/>
+  <path d="M90 480 C95 360 140 322 200 322 C260 322 305 360 310 480 Z" fill="#D95B72" opacity="0.9"/>
+  <rect x="180" y="265" width="40" height="68" rx="18" fill="#C17F59"/>
+  <path d="M140 165 Q200 95 260 165 L268 235 Q200 220 132 235 Z" fill="#3D2B30"/>
+  <ellipse cx="200" cy="212" rx="54" ry="64" fill="#C17F59"/>
+  <circle cx="180" cy="208" r="4.2" fill="#181516"/>
+  <circle cx="220" cy="208" r="4.2" fill="#181516"/>
+  <path d="M184 235 Q200 247 216 235" fill="none" stroke="#181516" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
