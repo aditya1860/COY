@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+.next-e2e/
+.next-run/
+out/
+build/
+next-env.d.ts
+
+# Environment & Local Database
+.env
+.env.local
+.env.*.local
+prisma/*.db
+prisma/*.db-journal
+prisma/*.db-shm
+prisma/*.db-wal
+*.db
+*.db-journal
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+tests/e2e/.auth/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
