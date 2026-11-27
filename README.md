@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Coy — Discover
 
 > **Assignment Notice:** This is an independent SDE internship assignment implementation inspired by Coy's privacy-first mutual-interest model. It is **not** Coy's official application.
@@ -145,3 +146,6 @@ To deploy to a hosted environment with PostgreSQL:
 - Real OTP/session authentication with per-user isolation.
 - Cursor-based feed pagination for large user bases.
 - Rate limiting and block/report controls.
+=======
+# COY
+>>>>>>> 1108c7c57c843b180458bd45bc14810d2e1427cb
